@@ -24,7 +24,7 @@
         "lint": "prettier --check src test"
     },
     "peerDependencies": {
-        "@arkade-os/sdk": ">=0.5.20",
+        "@arkade-os/sdk": ">=0.5.21",
         "lucide-react": ">=0.469.0",
         "react": ">=19.0.0",
         "react-dom": ">=19.0.0"
@@ -38,7 +38,7 @@
         "tailwind-merge": "^2.6.0"
     },
     "devDependencies": {
-        "@arkade-os/sdk": "0.5.20",
+        "@arkade-os/sdk": "0.5.21",
         "@types/react": "^19.0.0",
         "@types/react-dom": "^19.0.0",
         "lucide-react": "^0.469.0",
