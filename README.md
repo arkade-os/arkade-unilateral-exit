@@ -188,7 +188,7 @@ Consumers install by URL, with no registry involved:
 ```json
 {
     "dependencies": {
-        "@arkade-os/exit-ui": "https://github.com/arkade-os/arkade-unilateral-exit/releases/download/exit-ui-v0.2.0/arkade-os-exit-ui-0.2.0.tgz"
+        "@arkade-os/exit-ui": "https://github.com/arkade-os/arkade-unilateral-exit/releases/download/exit-ui-v0.3.0/arkade-os-exit-ui-0.3.0.tgz"
     }
 }
 ```
